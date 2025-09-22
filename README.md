@@ -1,0 +1,2 @@
+# mingpt
+Karpathy gpt
